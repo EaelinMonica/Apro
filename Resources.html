@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resources</title>
+<style>
+body{font-family:Arial;background:#f3f3f3;padding:40px}
+.box{background:white;padding:30px;border-radius:15px;max-width:700px;margin:auto}
+
+/* Page Transition Animation */
+body {
+opacity: 0;
+transform: translateY(20px);
+transition: all 0.5s ease;
+}
+
+body.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>Resources</h1>
+<ul>
+<li>Documentation</li>
+<li>Help Center</li>
+<li>API Guide</li>
+<li>Customer Support</li>
+</ul>
+
+<br>
+<a href="index.html">← Back </a>
+</div>
+
+</body>
+
+<script>
+
+/* Page load animation */
+window.onload = () => {
+document.body.classList.add("show");
+};
+
+/* Page exit animation */
+document.querySelectorAll("a").forEach(link => {
+link.addEventListener("click", function(e){
+
+if(this.href && this.target !== "_blank"){
+e.preventDefault();
+
+document.body.classList.remove("show");
+
+setTimeout(() => {
+window.location = this.href;
+}, 400);
+}
+});
+});
+
+</script>
+
+</html>

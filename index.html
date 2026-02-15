@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apro UI Design</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#f3f3f3}
+
+/* Container */
+.main-box{
+width:95%;
+max-width:1200px;
+margin:40px auto;
+background:white;
+border-radius:20px;
+padding:30px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Navbar */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding-bottom:20px;
+border-bottom:1px solid #eee;
+}
+
+/* SVG Logo */
+.logo{
+display:flex;
+align-items:center;
+gap:8px;
+font-size:22px;
+font-weight:bold;
+}
+
+.nav-links{display:flex;gap:25px;}
+.nav-links a{text-decoration:none;color:#333;}
+
+.nav-buttons button{
+margin-left:10px;
+padding:10px 18px;
+border-radius:8px;
+border:none;
+cursor:pointer;
+}
+
+.demo{background:#eee;}
+.apply{background:black;color:white}
+
+/* Hero */
+.hero{text-align:center;margin:40px 0;}
+.hero h1{font-size:32px;margin-bottom:10px}
+.hero p{color:#777}
+
+/* Layout */
+.grid{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:25px;
+}
+
+/* Dashboard UI */
+.dashboard{
+background:linear-gradient(135deg,#d8eef2,#bcd9df);
+padding:25px;
+border-radius:20px;
+}
+
+.account-card{
+background:white;
+padding:15px;
+border-radius:12px;
+margin-top:15px;
+}
+
+.transaction{
+display:flex;
+justify-content:space-between;
+padding:10px 0;
+border-bottom:1px solid #eee;
+}
+
+/* Right Cards */
+.right-cards{display:flex;flex-direction:column;gap:20px;}
+
+.card{
+background:#f6f6f6;
+padding:20px;
+border-radius:15px;
+}
+
+/* Apply Popup */
+.popup{
+display:none;
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+.popup button{
+margin-top:10px;
+padding:10px 20px;
+background:black;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* Page Transition Animation */
+body {
+opacity: 0;
+transform: translateY(20px);
+transition: all 0.5s ease;
+}
+
+body.show {
+opacity: 1;
+transform: translateY(0);
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:#fff;
+}
+
+/* menu container */
+.menu{
+  display:flex;
+  gap:15px;
+}
+
+/* products, resources box style */
+.menu-btn{
+  text-decoration:none;
+  padding:10px 18px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  color:black;
+  background:#f8f8f8;
+  font-weight:500;
+  transition:0.3s;
+}
+
+/* hover effect */
+.menu-btn:hover{
+  background:black;
+  color:white;
+}
+
+/* right side buttons */
+.demo{
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  background:#eee;
+}
+
+.apply{
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  background:black;
+  color:white;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="main-box">
+
+<!-- Navbar -->
+<div class="navbar">
+
+<div class="logo">
+<!-- SVG Logo Shape -->
+<svg width="35" height="20">
+<rect width="25" height="20" rx="10" fill="black"/>
+<circle cx="30" cy="10" r="8" fill="black"/>
+</svg>
+apro
+</div>
+<div class="navbar">
+
+  <div class="logo">Apro Banking
+
+  <div class="menu">
+    <a href="products.html" class="menu-btn">Products</a>
+    <a href="Resources.html" class="menu-btn">Resources</a>
+    <a href="pricing.html" class="menu-btn">Pricing</a>
+    <a href="blog.html" class="menu-btn">Blog</a>
+    <hr>
+    <a href="register.html" class="menu-btn">Apply Account</a>
+    <a href="login.html" class="menu-btn">Login</a>
+
+</div>
+  </div>
+  </div>
+</div>
+
+<div class="nav-buttons">
+<button class="demo">Request a demo</button>
+<button class="apply" onclick="openApply()">Apply now</button>
+</div>
+
+</div>
+
+<!-- Hero -->
+<div class="hero">
+<h1>Manage all spend and cash with Apro</h1>
+<p>The powerful business banking platform backed by an award-winning support team.</p>
+</div>
+
+<!-- Content -->
+<div class="grid">
+
+<!-- Real Banking Dashboard -->
+<div class="dashboard">
+
+<h3>Total Balance</h3>
+<h2>$254,783.37</h2>
+
+<div class="account-card">
+<h4>Recent Transactions</h4>
+
+<div class="transaction">
+<span>Amazon Payment</span>
+<span>- $200</span>
+</div>
+
+<div class="transaction">
+<span>Salary Credit</span>
+<span>+ $3000</span>
+</div>
+
+<div class="transaction">
+<span>Electric Bill</span>
+<span>- $150</span>
+</div>
+
+</div>
+
+</div>
+
+<!-- Right -->
+<div class="right-cards">
+<div class="card">
+<h3>Business Credit Cards</h3>
+<p>Stop non-compliant spend and automate expenses.</p>
+</div>
+
+<div class="card">
+<h3>Apro Treasury</h3>
+<p>Earn up to 5.30% yield on your cash.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- Apply Popup -->
+<div class="popup" id="applyBox">
+<h3>Apply for Account</h3>
+<label>
+<input type="checkbox" id="agree"> I agree to terms
+</label>
+<br>
+<button onclick="submitForm()">Submit</button>
+</div>
+
+<script>
+function openApply(){
+document.getElementById("applyBox").style.display="block";
+}
+
+function submitForm(){
+if(document.getElementById("agree").checked){
+alert("Application Submitted ✅");
+}
+
+else{
+alert("Please accept terms");
+}
+}
+
+/* Page load animation */
+window.onload = () => {
+document.body.classList.add("show");
+};
+
+/* Page exit animation */
+document.querySelectorAll("a").forEach(link => {
+link.addEventListener("click", function(e){
+
+if(this.href && this.target !== "_blank"){
+e.preventDefault();
+
+document.body.classList.remove("show");
+
+setTimeout(() => {
+window.location = this.href;
+}, 400);
+}
+});
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Register</title>
+</head>
+
+<body>
+
+<h2>Create Account</h2>
+
+<form onsubmit="registerUser(event)">
+<input required placeholder="Full Name"><br><br>
+<input required type="email" placeholder="Email"><br><br>
+<input required type="password" placeholder="Password"><br><br>
+
+<button>Create Account</button>
+</form>
+
+<a href="index.html">Back Home</a>
+
+<script>
+function registerUser(e){
+e.preventDefault();
+alert("Account Created ✅");
+window.location="login.html";
+}
+</script>
+
+</body>
+</html>
